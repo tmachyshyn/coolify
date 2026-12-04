@@ -7,7 +7,7 @@
 
 services:
   espocrm:
-    image: espocrm/espocrm:10
+    image: espocrm:10
     container_name: espocrm
     environment:
       - SERVICE_URL_ESPOCRM
@@ -35,7 +35,7 @@ services:
       retries: 3
 
   espocrm-daemon:
-    image: espocrm/espocrm:10
+    image: espocrm:10
     container_name: espocrm-daemon
     volumes_from:
       - espocrm
@@ -52,7 +52,7 @@ services:
       retries: 3
 
   espocrm-websocket:
-    image: espocrm/espocrm:10
+    image: espocrm:10
     container_name: espocrm-websocket
     environment:
       - SERVICE_URL_ESPOCRM_WEBSOCKET_8080
